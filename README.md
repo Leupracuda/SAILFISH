@@ -1,3 +1,24 @@
+
+
+
+
+### Important: Administrator Authentication
+
+SAILFISH may request administrator privileges (`sudo`) during startup or when performing operations that require elevated permissions.
+
+Depending on the operation, an authentication prompt may appear in either the graphical interface (GUI) or the terminal (command-line interface).
+
+- **GUI:** Watch for a system authentication dialog appearing on your desktop.
+- **Terminal:** Watch the terminal window used to launch SAILFISH for a password prompt.
+- Enter your normal Linux user password when requested.
+- Some operations may require additional authentication after startup.
+
+These prompts are part of your Linux system's privilege authentication process, not a separate SAILFISH password.
+
+**Important:** If a password prompt appears, SAILFISH may be waiting for authentication before continuing.
+<img width="1092" height="350" alt="2026-11-29_00-31" src="https://github.com/user-attachments/assets/131a6ae4-dae4-4f19-a943-67f87de0613e" />
+
+
 # SAILFISH — Network, Packet & Systems Toolkit
 
 **SAILFISH** is a Linux-focused network and systems toolkit built to bring several everyday networking, packet-crafting, remote-access, encryption, and Ansible workflows into one desktop application.
