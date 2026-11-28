@@ -1008,7 +1008,7 @@ Encrypt a file before sharing it or decrypt a file received from another party.
 
 Choose the appropriate password, shared-key or RSA keypair workflow.
 
-#### Step 6 — Automate
+#### Step 6 — Ansible
 
 Open Fleet Ops.
 
