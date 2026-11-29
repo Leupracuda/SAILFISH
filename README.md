@@ -66,7 +66,7 @@ The goal is to keep the tools organized without making the application feel like
 
 Before getting into the individual panels, there are a few things worth understanding.
 
-**NOTE**:**Again,a prompt might appear in your gui AND terminal ...check your terminal and enter your 'sudo' password**
+**NOTE**:**Again,a password prompt will appear in your gui AND terminal ...check your terminal for any password prompt and enter your 'sudo' password**
 <img width="1092" height="350" alt="2026-11-29_00-31" src="https://github.com/user-attachments/assets/131a6ae4-dae4-4f19-a943-67f87de0613e" />
 
 
