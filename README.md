@@ -66,6 +66,10 @@ The goal is to keep the tools organized without making the application feel like
 
 Before getting into the individual panels, there are a few things worth understanding.
 
+**NOTE**:**Again,a prompt might appear in your gui AND terminal ...check your terminal and enter your 'sudo' password**
+<img width="1092" height="350" alt="2026-11-29_00-31" src="https://github.com/user-attachments/assets/131a6ae4-dae4-4f19-a943-67f87de0613e" />
+
+
 SAILFISH is designed to run as your normal Linux desktop user. It does not need to be launched with `sudo`.
 
 Some networking operations require elevated privileges, however. When one of those operations is requested, SAILFISH may ask for your administrator password.
