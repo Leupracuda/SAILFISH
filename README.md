@@ -2,6 +2,11 @@
 
 ### Important: Administrator Authentication
 
+****Administrator Authentication Required****
+
+**SAILFISH requires elevated system privileges to access and operate the necessary system tools.**
+
+**You will be prompted to enter your administrator password twice: once through the GUI and once through the terminal.**
 SAILFISH may request administrator privileges (`sudo`) during startup or when performing operations that require elevated permissions.
 
 Depending on the operation, an authentication prompt may appear in either the graphical interface (GUI) or the terminal (command-line interface).
@@ -1133,8 +1138,6 @@ Refer to the included tools and dependencies documentation for the distinction.
 ## 10. A Note From the Developer
 
 **Ubuntu 22.04 LTS (64-bit, x86_64) is the primary target for SAILFISH. This is the environment used for the Docker build.**
-
-**The source code will be made available soon for review and bug reports.**
 
 SAILFISH started with a simple goal: **making common tasks easier without having to remember command-line syntax for every operation.**
 
