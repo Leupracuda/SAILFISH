@@ -859,7 +859,8 @@ Select your playbook file through the Fleet Ops interface.
 
 The playbook and inventory work together: the inventory identifies the machines, while the playbook describes the work.
 
-<img width="1666" height="892" alt="2026-10-31_20-46" src="https://github.com/user-attachments/assets/e8fb7ad6-82f2-494a-8cec-c99d88ae8b22" />
+<img width="2042" height="1128" alt="2026-12-02_13-47" src="https://github.com/user-attachments/assets/ecdf8481-6e58-4b03-96d8-28c2487d17d7" />
+
 
 ### 6.4 Limit Host / Group — Control the Scope
 
