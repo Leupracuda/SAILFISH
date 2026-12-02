@@ -6,7 +6,7 @@
 
 **SAILFISH requires elevated system privileges to access and operate the necessary system tools.**
 
-**You will be prompted to enter your administrator password twice: once through the GUI and once through the terminal.**
+**FOR DEVELOPERS RUNNING THE ./BIN ON TERMINAL You will be prompted to enter your administrator password twice: once through the GUI and once through the terminal.**
 SAILFISH may request administrator privileges (`sudo`) during startup or when performing operations that require elevated permissions.
 
 Depending on the operation, an authentication prompt may appear in either the graphical interface (GUI) or the terminal (command-line interface).
@@ -19,7 +19,9 @@ Depending on the operation, an authentication prompt may appear in either the gr
 These prompts are part of your Linux system's privilege authentication process, not a separate SAILFISH password.
 
 **Important:** If a password prompt appears, SAILFISH may be waiting for authentication before continuing.
-<img width="1092" height="350" alt="2026-11-29_00-31" src="https://github.com/user-attachments/assets/131a6ae4-dae4-4f19-a943-67f87de0613e" />
+
+ <img width="1272" height="326" alt="2026-12-02_13-38" src="https://github.com/user-attachments/assets/a3c17d85-9355-48fd-8050-dad21c5c375e" />
+
 
 
 # SAILFISH — Network, Packet & Systems Toolkit
@@ -71,9 +73,9 @@ The goal is to keep the tools organized without making the application feel like
 
 Before getting into the individual panels, there are a few things worth understanding.
 
-**NOTE**:**Again,a password prompt will appear in your gui AND terminal ...check your terminal for any password prompt and enter your 'sudo' password**
-<img width="1092" height="350" alt="2026-11-29_00-31" src="https://github.com/user-attachments/assets/131a6ae4-dae4-4f19-a943-67f87de0613e" />
+**NOTE**:**Again..FOR DEVELOPERS RUNNING THE APP ON TERMINAL,a password prompt will appear in your gui AND terminal ...check your terminal for any password prompt and enter your 'sudo' password**
 
+ <img width="1272" height="326" alt="2026-12-02_13-38" src="https://github.com/user-attachments/assets/a3c17d85-9355-48fd-8050-dad21c5c375e" />
 
 SAILFISH is designed to run as your normal Linux desktop user. It does not need to be launched with `sudo`.
 
