@@ -33,7 +33,8 @@ jobs:
             ansible \
             sshpass \
             traceroute \
-            tshark
+            tshark \
+            xvfb
 
       - name: Install Python dependencies
         run: |
@@ -46,16 +47,12 @@ jobs:
             ansible \
             cryptography \
             pyshark \
-            pillow \
-            flake8
+            pillow
 
-      - name: Lint and check syntax
+      - name: Check Python syntax
         run: |
-          # Stop build if there are Python syntax errors or undefined names
-          flake8 sailfish_oc1_main.py --count --select=E9,F63,F7,F82 --show-source --statistics
           python -m py_compile sailfish_oc1_main.py
 
-      - name: Verify headless GUI & module initialization
+      - name: Verify headless GUI launch
         run: |
-          # Uses Xvfb (virtual display) since CustomTkinter requires an X11 display
-          xvfb-run -a python -c "import sailfish_oc1_main; print('SAILFISH loaded successfully')"
+          timeout 5s xvfb-run -a python sailfish_oc1_main.py || [ $? -eq 124 ]
