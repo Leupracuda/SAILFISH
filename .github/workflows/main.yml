@@ -1,0 +1,61 @@
+name: sailfish_oc1
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-and-test:
+    name: Validate SAILFISH on Ubuntu 22.04
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.10
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Install native Linux system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            python3-tk \
+            nmap \
+            openssh-client \
+            openssh-server \
+            iproute2 \
+            nftables \
+            ansible \
+            sshpass \
+            traceroute \
+            tshark
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install \
+            customtkinter \
+            python-nmap \
+            scapy \
+            paramiko \
+            ansible \
+            cryptography \
+            pyshark \
+            pillow \
+            flake8
+
+      - name: Lint and check syntax
+        run: |
+          # Stop build if there are Python syntax errors or undefined names
+          flake8 sailfish_oc1_main.py --count --select=E9,F63,F7,F82 --show-source --statistics
+          python -m py_compile sailfish_oc1_main.py
+
+      - name: Verify headless GUI & module initialization
+        run: |
+          # Uses Xvfb (virtual display) since CustomTkinter requires an X11 display
+          xvfb-run -a python -c "import sailfish_oc1_main; print('SAILFISH loaded successfully')"
